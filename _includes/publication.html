@@ -1,0 +1,20 @@
+{%- assign me = site.author.name -%}
+{%- assign me_bold = '<strong>' | append: me | append: '</strong>' -%}
+<li class="pub">
+  <p class="pub-title">
+    {%- if include.pub.url -%}
+      <a href="{{ include.pub.url }}" target="_blank" rel="noopener">{{ include.pub.title }}</a>
+    {%- else -%}
+      {{ include.pub.title }}
+    {%- endif -%}
+  </p>
+  <p class="pub-authors">
+    {{ include.pub.authors | replace: me, me_bold }}
+    {%- if include.pub.note %} <span class="pub-note">({{ include.pub.note }})</span>{% endif -%}
+  </p>
+  <p class="pub-venue">
+    <span class="tag">{{ include.pub.type | capitalize }}</span>
+    <em>{{ include.pub.venue }}</em>
+    {%- unless include.pub.url %} <span class="pub-note">· to appear</span>{% endunless -%}
+  </p>
+</li>

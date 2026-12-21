@@ -1,0 +1,44 @@
+# Site settings — edit here, GitHub Pages rebuilds automatically on push.
+title: Jaehee Kim
+description: >-
+  Jaehee Kim — Ph.D. student in Electrical Engineering at POSTECH.
+  Digital hardware design for forward error correction (FEC) and
+  quantum error correction (QEC) systems.
+url: "https://eejay98.github.io"
+baseurl: ""
+lang: en
+
+author:
+  name: Jaehee Kim
+  role: Ph.D. Student, Electrical Engineering
+  affiliation: POSTECH
+  email: jayjay@postech.ac.kr
+  avatar: /assets/img/jaehee.jpg
+  # cv: /assets/cv/cv.pdf   # uncomment once a PDF is placed there
+
+social:
+  - name: Email
+    url: "mailto:jayjay@postech.ac.kr"
+  - name: Google Scholar
+    url: "https://scholar.google.com/citations?user=3yqlGckAAAAJ&hl=ko"
+  - name: GitHub
+    url: "https://github.com/eejay98"
+  - name: LinkedIn
+    url: "https://www.linkedin.com/in/jaehee-kim-3a1755398/"
+
+nav:
+  - title: Home
+    url: /
+  - title: Publications
+    url: /publications.html
+
+markdown: kramdown
+plugins:
+  - jekyll-seo-tag
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE.md
+  - vendor

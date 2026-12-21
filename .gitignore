@@ -7,3 +7,11 @@ Thumbs.db
 
 # macOS metadata
 ._*
+
+# Jekyll build output
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+vendor/
+Gemfile.lock

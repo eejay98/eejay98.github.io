@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  {% seo title=false %}
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/img/favicon.svg' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+  <script>
+    // Apply the saved theme before first paint to avoid a flash.
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <nav class="top-nav">
+    <div class="top-nav-inner">
+      <div class="nav-links">
+        {%- for item in site.nav %}
+        <a href="{{ item.url | relative_url }}"{% if page.url == item.url or page.permalink == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+        {%- endfor %}
+      </div>
+      <button id="theme-toggle" type="button" aria-label="Toggle dark mode">Dark</button>
+    </div>
+  </nav>
+
+  <div class="wrapper">
+    <aside class="sidebar">
+      <a href="{{ '/' | relative_url }}">
+        <img class="avatar" src="{{ site.author.avatar | relative_url }}" alt="Portrait of {{ site.author.name }}" width="160" height="160">
+      </a>
+      <h1 class="name">{{ site.author.name }}</h1>
+      <p class="role">{{ site.author.role }}<br>{{ site.author.affiliation }}</p>
+      <ul class="social">
+        {%- for s in site.social %}
+        <li><a href="{{ s.url }}"{% unless s.url contains 'mailto:' %} target="_blank" rel="noopener me"{% endunless %}>{{ s.name }}</a></li>
+        {%- endfor %}
+        {%- if site.author.cv %}
+        <li><a href="{{ site.author.cv | relative_url }}">CV (PDF)</a></li>
+        {%- endif %}
+      </ul>
+    </aside>
+
+    <main class="content">
+      {{ content }}
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <p>© {{ site.time | date: '%Y' }} {{ site.author.name }}. Built with Jekyll, hosted on GitHub Pages.</p>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var btn = document.getElementById('theme-toggle');
+      function current() {
+        return root.getAttribute('data-theme') ||
+          (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      }
+      function label() { btn.textContent = current() === 'dark' ? 'Light' : 'Dark'; }
+      btn.addEventListener('click', function () {
+        var next = current() === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        try { localStorage.setItem('theme', next); } catch (e) {}
+        label();
+      });
+      label();
+    })();
+  </script>
+</body>
+</html>

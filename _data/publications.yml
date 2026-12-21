@@ -1,0 +1,82 @@
+# Newest first. Fields:
+#   title, authors, venue, year   (required)
+#   type: journal | conference    (required)
+#   url                           (optional — omit until the paper is online)
+#   note                          (optional, e.g. "*equal contribution")
+#   selected: true                (optional — shows on the home page)
+
+- title: "Retention-Resilient ECRAM-PIM Training System with Device-Algorithm-Controller Co-Design"
+  authors: "Jinho Byun*, Jung Gyu Min*, Seungkun Kim*, Jeonghoon Son, Jaehee Kim, Youngjoo Lee, and Seyoung Kim"
+  note: "*equal contribution"
+  venue: "IEEE Transactions on Circuits and Systems I: Regular Papers (TCAS-I), 2026."
+  year: 2026
+  type: journal
+
+- title: "Low-Latency Software-Defined 5G NR PUSCH Receiver with Mixed-Precision SIMD Acceleration"
+  authors: "Jaehee Kim*, Chanhee Lee*, Jaewha Kim, Nam-Il Kim, and Youngjoo Lee"
+  note: "*equal contribution"
+  venue: "IEEE International Symposium on Circuits and Systems (ISCAS), Shanghai, China, May 2026."
+  year: 2026
+  type: conference
+  url: "https://ieeexplore.ieee.org/document/11562761"
+
+- title: "A 1.1mm², 14.4ns, 13.1pJ/b Forward Error Correction with Ordered-Statistics Post Processing for Ultra-Reliable and Low-Latency Communications"
+  authors: "Cheng-Hsun Lu, Wei Tang, Jaehee Kim, Youngjoo Lee, and Zhengya Zhang"
+  venue: "IEEE International Solid-State Circuits Conference (ISSCC), San Francisco, CA, USA, Feb. 2026."
+  year: 2026
+  type: conference
+  url: "https://ieeexplore.ieee.org/document/11409261"
+
+- title: "Hybrid Ordered Statistics Decoding of Short-Length BCH Codes for URLLC Systems: Theoretical Analysis and Decoder Implementation"
+  authors: "Jaehee Kim, Changhyeon Kim, Sangbu Yun, Dongyun Kam, Soonhyun Kwon, Yongjune Kim, and Youngjoo Lee"
+  venue: "IEEE Transactions on Circuits and Systems I: Regular Papers (TCAS-I), vol. 72, no. 11, pp. 6528-6540, Nov. 2025."
+  year: 2025
+  type: journal
+  url: "https://ieeexplore.ieee.org/document/11007600"
+  selected: true
+
+- title: "FPGA-Based Real-Time ISP Accelerator Using Low-Cost Line Buffers and Non-Linear Functions"
+  authors: "Seungwoo Hong, Jung Gyu Min, Jin Hyun, Jaehee Kim, Dongyun Kam, Eunji Yoo, Pilsu Kim, Jaehyung Yoo, Hyong-Euk Lee, and Youngjoo Lee"
+  venue: "IEEE Asia Pacific Conference on Circuits and Systems (APCCAS), Busan, Korea, Oct. 2025."
+  year: 2025
+  type: conference
+  url: "https://ieeexplore.ieee.org/document/11377941"
+
+- title: "Ultra-Fast CV-ECRAM-based Analog PIM with Dynamic Retention Compensation Techniques"
+  authors: "Seungkun Kim*, Jinho Byun*, Jung Gyu Min*, Jeonghoon Son, Jaehee Kim, Youngjoo Lee, and Seyoung Kim"
+  note: "*equal contribution"
+  venue: "IEEE European Solid-State Electronics Research Conference (ESSERC), Munich, Germany, Sep. 2025."
+  year: 2025
+  type: conference
+  url: "https://ieeexplore.ieee.org/document/11214069"
+
+- title: "A Design Framework for Cost-Efficient Sorters With Arbitrary Input/Output Constraints"
+  authors: "Jaehee Kim*, Sangil Han*, Dongyun Kam, Byeong Yong Kong, and Youngjoo Lee"
+  note: "*equal contribution"
+  venue: "IEEE Transactions on Circuits and Systems I: Regular Papers (TCAS-I), vol. 71, no. 12, pp. 5410-5419, Dec. 2024."
+  year: 2024
+  type: journal
+  url: "https://ieeexplore.ieee.org/document/10598363"
+  selected: true
+
+- title: "Constrained Sorter Design using Zero-One Principle"
+  authors: "Sangil Han*, Jaehee Kim*, Dongyun Kam, Byeong Yong Kong, Mijung Kim, Young-Seok Kim, and Youngjoo Lee"
+  note: "*equal contribution"
+  venue: "IEEE International Symposium on Circuits and Systems (ISCAS), Singapore, Singapore, May 2024."
+  year: 2024
+  type: conference
+  url: "https://ieeexplore.ieee.org/document/10557942"
+
+- title: "Energy-Efficient Intelligent EPTS Device using Novel DCNN-based Dynamic Sensor Activation"
+  authors: "Hyunsung Kim, Jaehee Kim, Young-Seok Kim, Mijung Kim, and Youngjoo Lee"
+  venue: "IEEE International Conference on Artificial Intelligence Circuits and Systems (AICAS), June 2021."
+  year: 2021
+  type: conference
+  url: "https://ieeexplore.ieee.org/document/9458469"
+
+- title: "Energy-Efficient Wearable EPTS Device Using On-Device DCNN Processing for Football Activity Classification"
+  authors: "Hyunsung Kim, Jaehee Kim, Young-Seok Kim, Mijung Kim, and Youngjoo Lee"
+  venue: "Sensors, vol. 20, no. 21:6004, pp. 1-15, Oct. 2020."
+  year: 2020
+  type: journal
+  url: "https://www.mdpi.com/1424-8220/20/21/6004"
