@@ -1,4 +1,6 @@
-# Newest first. `text` accepts inline Markdown.
+# Newest first: add new items at the top. Only the first 5 are shown on the
+# home page; older items can stay here as an archive.
+# `text` accepts inline Markdown, e.g. [Venue name](paper URL).
 
 - date: "Dec. 2026"
   text: >-
@@ -10,7 +12,7 @@
   text: >-
     Our paper "Retention-Resilient ECRAM-PIM Training System with
     Device-Algorithm-Controller Co-Design" has been accepted for publication in
-    the IEEE Transactions on Circuits and Systems I: Regular Papers (TCAS-I).
+    the [IEEE Transactions on Circuits and Systems I: Regular Papers (TCAS-I)](https://ieeexplore.ieee.org/document/11599758).
 
 - date: "Mar. 2026"
   text: >-
@@ -27,4 +29,4 @@
   text: >-
     Our paper "Low-Latency Software-Defined 5G NR PUSCH Receiver with
     Mixed-Precision SIMD Acceleration" has been accepted for presentation at the
-    2026 IEEE International Symposium on Circuits and Systems (ISCAS 2026).
+    [2026 IEEE International Symposium on Circuits and Systems (ISCAS 2026)](https://ieeexplore.ieee.org/document/11562761).

@@ -16,9 +16,10 @@
 - title: "Retention-Resilient ECRAM-PIM Training System with Device-Algorithm-Controller Co-Design"
   authors: "Jinho Byun*, Jung Gyu Min*, Seungkun Kim*, Jeonghoon Son, Jaehee Kim, Youngjoo Lee, and Seyoung Kim"
   note: "*equal contribution"
-  venue: "IEEE Transactions on Circuits and Systems I: Regular Papers (TCAS-I), 2026."
+  venue: "IEEE Transactions on Circuits and Systems I: Regular Papers (TCAS-I), early access, 2026."
   year: 2026
   type: journal
+  url: "https://ieeexplore.ieee.org/document/11599758"
 
 - title: "Low-Latency Software-Defined 5G NR PUSCH Receiver with Mixed-Precision SIMD Acceleration"
   authors: "Jaehee Kim*, Chanhee Lee*, Jaewha Kim, Nam-Il Kim, and Youngjoo Lee"

@@ -19,7 +19,7 @@ permalink: /
 <section id="news">
   <h2>News</h2>
   <ul class="rows">
-    {%- for item in site.data.news %}
+    {%- for item in site.data.news limit: 5 %}
     <li class="row">
       <span class="row-date">{{ item.date }}</span>
       <span class="row-body">{{ item.text | markdownify | remove: '<p>' | remove: '</p>' }}</span>

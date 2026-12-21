@@ -173,6 +173,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .pub-title a { color: var(--text); }
 .pub-title a:hover { color: var(--accent); }
 .pub-authors { font-size: 0.93rem; margin-top: 0.2rem !important; }
+.pub-authors strong { text-decoration: underline; text-underline-offset: 0.18em; }
 .pub-venue { font-size: 0.9rem; color: var(--muted); margin-top: 0.2rem !important; }
 .pub-note { color: var(--muted); font-size: 0.88rem; }
 .tag {
