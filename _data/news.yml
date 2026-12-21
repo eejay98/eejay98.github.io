@@ -1,5 +1,11 @@
 # Newest first. `text` accepts inline Markdown.
 
+- date: "Dec. 2026"
+  text: >-
+    Our paper "Symmetry-Breaking Initialization for Enhanced Min-Sum Decoding of
+    Quantum LDPC Codes" has been accepted for publication in the
+    [IEEE Communications Letters](https://ieeexplore.ieee.org/document/11831266).
+
 - date: "Jun. 2026"
   text: >-
     Our paper "Retention-Resilient ECRAM-PIM Training System with

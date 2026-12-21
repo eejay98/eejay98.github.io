@@ -6,6 +6,8 @@
   --line: #e4e1da;
   --accent: #1f4e79;
   --tag-bg: #eaf0f6;
+  --conf: #8a4a0c;
+  --conf-bg: #f8ecdd;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -17,6 +19,8 @@
     --line: #2c3239;
     --accent: #8fbbe6;
     --tag-bg: #232b34;
+    --conf: #e9b27c;
+    --conf-bg: #352a1f;
   }
 }
 
@@ -28,6 +32,8 @@
   --line: #2c3239;
   --accent: #8fbbe6;
   --tag-bg: #232b34;
+  --conf: #e9b27c;
+  --conf-bg: #352a1f;
 }
 
 * { box-sizing: border-box; }
@@ -182,6 +188,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   margin-right: 0.35rem;
   vertical-align: 0.08em;
 }
+.tag-conference { color: var(--conf); background: var(--conf-bg); }
 
 .plain li { padding: 0.25rem 0; }
 

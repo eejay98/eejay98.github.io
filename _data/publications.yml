@@ -5,6 +5,14 @@
 #   note                          (optional, e.g. "*equal contribution")
 #   selected: true                (optional — shows on the home page)
 
+- title: "Symmetry-Breaking Initialization for Enhanced Min-Sum Decoding of Quantum LDPC Codes"
+  authors: "Jaehee Kim, Zhengya Zhang, and Youngjoo Lee"
+  venue: "IEEE Communications Letters, vol. 31, pp. 21-25, 2027."
+  year: 2027
+  type: journal
+  url: "https://ieeexplore.ieee.org/document/11831266"
+  selected: true
+
 - title: "Retention-Resilient ECRAM-PIM Training System with Device-Algorithm-Controller Co-Design"
   authors: "Jinho Byun*, Jung Gyu Min*, Seungkun Kim*, Jeonghoon Son, Jaehee Kim, Youngjoo Lee, and Seyoung Kim"
   note: "*equal contribution"
