@@ -46,7 +46,9 @@ permalink: /
 <section id="experience">
   <h2>Experience</h2>
   <ul class="entries">
-    {%- for e in site.data.experience %}
+    {%- comment -%} "present" sorts after any "YYYY-MM", so reversing puts ongoing roles first. {%- endcomment -%}
+    {%- assign experience = site.data.experience | sort: "end" | reverse -%}
+    {%- for e in experience %}
     <li class="entry">
       <img class="logo" src="{{ e.logo | relative_url }}" alt="" width="44" height="44">
       <div class="entry-body">
@@ -72,8 +74,8 @@ permalink: /
   <p><a href="{{ '/publications.html' | relative_url }}">Full publication list →</a></p>
 </section>
 
-<section id="awards">
-  <h2>Awards</h2>
+<section id="recognition">
+  <h2>Recognition</h2>
   <ul class="plain">
     {%- for a in site.data.awards %}
     <li><strong>{{ a.title }}</strong>, {{ a.org }}</li>

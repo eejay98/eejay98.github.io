@@ -1,9 +1,6 @@
-- institution: University of Michigan, Ann Arbor
-  logo: /assets/img/umich.png
-  role: Visiting Researcher
-  department: Department of Electrical Engineering and Computer Science
-  advisor: Prof. Zhengya Zhang, IEEE Fellow
-  period: Mar. 2026 – Aug. 2026
+# Shown sorted by `end`: ongoing ("present") first, then the most recently
+# ended. Write `end` as "YYYY-MM" (quoted) or "present"; the order of items
+# in this file does not matter.
 
 - institution: POSTECH
   logo: /assets/img/postech.png
@@ -11,6 +8,15 @@
   department: Department of Electrical Engineering
   advisor: Prof. Youngjoo Lee and Prof. Yongjune Kim
   period: Sep. 2022 – Present
+  end: "present"
+
+- institution: University of Michigan, Ann Arbor
+  logo: /assets/img/umich.png
+  role: Visiting Researcher
+  department: Department of Electrical Engineering and Computer Science
+  advisor: Prof. Zhengya Zhang, IEEE Fellow
+  period: Mar. 2026 – Aug. 2026
+  end: "2026-08"
 
 - institution: POSTECH
   logo: /assets/img/postech.png
@@ -18,3 +24,4 @@
   department: Department of Electrical Engineering
   advisor: Prof. Youngjoo Lee
   period: Dec. 2019 – Apr. 2021
+  end: "2021-04"
