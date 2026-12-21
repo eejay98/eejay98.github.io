@@ -7,6 +7,8 @@ description: >-
 url: "https://eejay98.github.io"
 baseurl: ""
 lang: en
+# Build time (used for "Last updated" in the footer) is shown in this zone.
+timezone: Asia/Seoul
 
 author:
   name: Jaehee Kim

@@ -4,12 +4,14 @@
   --text: #1d2126;
   --muted: #5d6670;
   --line: #e4e1da;
-  --accent: #1f4e79;
-  --tag-bg: #eaf0f6;
-  --conf: #8a4a0c;
-  --conf-bg: #f8ecdd;
+  /* POSTECH Red (official RGB 166 25 85) and a POSTECH Orange shade dark enough for text. */
+  --accent: #a61955;
+  --tag-bg: #f8e7ee;
+  --conf: #8a5a00;
+  --conf-bg: #fcf0d6;
 }
 
+/* Dark mode: lighter tints of the same two brand colors, for contrast on the dark background. */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #14171b;
@@ -17,10 +19,10 @@
     --text: #e6e8eb;
     --muted: #9aa4ae;
     --line: #2c3239;
-    --accent: #8fbbe6;
-    --tag-bg: #232b34;
-    --conf: #e9b27c;
-    --conf-bg: #352a1f;
+    --accent: #ec7aa5;
+    --tag-bg: #3a1f2b;
+    --conf: #f3be55;
+    --conf-bg: #372b12;
   }
 }
 
@@ -30,10 +32,10 @@
   --text: #e6e8eb;
   --muted: #9aa4ae;
   --line: #2c3239;
-  --accent: #8fbbe6;
-  --tag-bg: #232b34;
-  --conf: #e9b27c;
-  --conf-bg: #352a1f;
+  --accent: #ec7aa5;
+  --tag-bg: #3a1f2b;
+  --conf: #f3be55;
+  --conf-bg: #372b12;
 }
 
 * { box-sizing: border-box; }
@@ -74,7 +76,13 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 .nav-links { display: flex; gap: 1.5rem; }
 .nav-links a { color: var(--muted); font-weight: 500; }
-.nav-links a[aria-current="page"] { color: var(--text); }
+.nav-links a[aria-current="page"] {
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.45em;
+}
 #theme-toggle {
   font: inherit;
   font-size: 0.85rem;
@@ -129,6 +137,17 @@ ul { margin: 0; padding: 0; list-style: none; }
   margin: 0 0 1rem;
   padding-bottom: 0.4rem;
   border-bottom: 1px solid var(--line);
+  position: relative;
+}
+/* Short POSTECH Red bar over the start of each section rule. */
+.content h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 2.5rem;
+  height: 2px;
+  background: var(--accent);
 }
 .content h3.year {
   font-size: 0.95rem;
@@ -173,7 +192,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .pub-title a { color: var(--text); }
 .pub-title a:hover { color: var(--accent); }
 .pub-authors { font-size: 0.93rem; margin-top: 0.2rem !important; }
-.pub-authors strong { text-decoration: underline; text-underline-offset: 0.18em; }
+.pub-authors strong { text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 0.18em; }
 .pub-venue { font-size: 0.9rem; color: var(--muted); margin-top: 0.2rem !important; }
 .pub-note { color: var(--muted); font-size: 0.88rem; }
 .tag {
@@ -202,6 +221,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   padding: 1.5rem;
 }
 .site-footer p { margin: 0; }
+.site-footer .updated { margin-top: 0.2rem; font-size: 0.8rem; }
 
 /* Small screens */
 @media (max-width: 760px) {
