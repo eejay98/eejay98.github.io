@@ -5,15 +5,17 @@ permalink: /publications.html
 description: Full publication list of Jaehee Kim.
 ---
 
-<section id="publications">
-  <h2>Publications</h2>
-  {%- assign by_year = site.data.publications | group_by: "year" -%}
-  {%- for group in by_year %}
-  <h3 class="year">{{ group.name }}</h3>
-  <ul class="pubs">
-    {%- for pub in group.items %}
-    {% include publication.html pub=pub %}
-    {%- endfor %}
-  </ul>
-  {%- endfor %}
-</section>
+<header class="page-head">
+  <p><a href="{{ '/' | relative_url }}">{{ site.author.name }}</a></p>
+  <h1>Publications</h1>
+</header>
+
+<main>
+  <section>
+    <ul class="pubs">
+      {%- for pub in site.data.publications %}
+      {% include publication.html pub=pub %}
+      {%- endfor %}
+    </ul>
+  </section>
+</main>

@@ -12,8 +12,8 @@ timezone: Asia/Seoul
 
 author:
   name: Jaehee Kim
-  role: Ph.D. Candidate
-  affiliation: POSTECH EE
+  # One line under the name at the top of the home page.
+  tagline: Digital hardware for forward error correction and quantum error correction.
   email: jayjay@postech.ac.kr
   avatar: /assets/img/jaehee.jpg
   # cv: /assets/cv/cv.pdf   # uncomment once a PDF is placed there
@@ -28,11 +28,16 @@ social:
   - name: LinkedIn
     url: "https://www.linkedin.com/in/jaehee-kim-3a1755398/"
 
+# Sections of the home page.
 nav:
-  - title: Home
-    url: /
+  - title: About
+    url: /#about
   - title: Publications
-    url: /publications.html
+    url: /#publications
+  - title: Experience
+    url: /#experience
+  - title: Contact
+    url: /#contact
 
 markdown: kramdown
 plugins:

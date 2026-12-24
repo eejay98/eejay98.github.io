@@ -1,20 +1,38 @@
 {%- assign me = site.author.name -%}
 {%- assign me_bold = '<strong>' | append: me | append: '</strong>' -%}
-<li class="pub">
-  <p class="pub-title">
-    {%- if include.pub.url -%}
-      <a href="{{ include.pub.url }}" target="_blank" rel="noopener">{{ include.pub.title }}</a>
-    {%- else -%}
-      {{ include.pub.title }}
-    {%- endif -%}
-  </p>
-  <p class="pub-authors">
-    {{ include.pub.authors | replace: me, me_bold }}
-    {%- if include.pub.note %} <span class="pub-note">({{ include.pub.note }})</span>{% endif -%}
-  </p>
-  <p class="pub-venue">
-    <span class="tag tag-{{ include.pub.type }}">{{ include.pub.type | capitalize }}</span>
-    <em>{{ include.pub.venue }}</em>
-    {%- unless include.pub.url %} <span class="pub-note">· to appear</span>{% endunless -%}
+{%- assign me_star = me | append: '*' -%}
+{%- comment -%}
+  Papers led by the site owner are highlighted automatically: "Co-first author" when the
+  name is starred for equal contribution, "First author" when it comes first in `authors`.
+{%- endcomment -%}
+{%- assign first = include.pub.authors | split: ',' | first | split: ' and ' | first | remove: '*' | strip -%}
+{%- assign role = '' -%}
+{%- if include.pub.note contains 'equal contribution' and include.pub.authors contains me_star -%}
+  {%- assign role = 'Co-first author' -%}
+{%- elsif first == me -%}
+  {%- assign role = 'First author' -%}
+{%- endif -%}
+<li class="pub{% if include.pub.selected %} selected{% endif %}{% if role != '' %} lead{% endif %}">
+  <span class="pub-year">{{ include.pub.year }}</span>
+  <div class="pub-main">
+    <p class="pub-title">
+      {%- if include.pub.url -%}
+        <a href="{{ include.pub.url }}" target="_blank" rel="noopener">{{ include.pub.title }}</a>
+      {%- else -%}
+        {{ include.pub.title }}
+      {%- endif -%}
+    </p>
+    <p class="pub-authors">
+      {{ include.pub.authors | replace: me, me_bold }}
+      {%- if include.pub.note %} <span class="muted">({{ include.pub.note }})</span>{% endif -%}
+    </p>
+    <p class="pub-venue">
+      {{- include.pub.venue }}
+      {%- unless include.pub.url %} · to appear{% endunless -%}
+    </p>
+  </div>
+  <p class="pub-meta">
+    <span class="type-{{ include.pub.type }}">{{ include.pub.type | capitalize }}</span>
+    {%- if role != '' %} <span class="pub-role">{{ role }}</span>{% endif -%}
   </p>
 </li>

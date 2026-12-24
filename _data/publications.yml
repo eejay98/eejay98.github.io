@@ -3,7 +3,10 @@
 #   type: journal | conference    (required)
 #   url                           (optional — omit until the paper is online)
 #   note                          (optional, e.g. "*equal contribution")
-#   selected: true                (optional — shows on the home page)
+#   selected: true                (optional — shown before "Show all" is pressed)
+#
+# First-author papers are highlighted automatically: your name comes first in
+# `authors`, or it is starred ("Jaehee Kim*") and note says "equal contribution".
 
 - title: "Symmetry-Breaking Initialization for Enhanced Min-Sum Decoding of Quantum LDPC Codes"
   authors: "Jaehee Kim, Zhengya Zhang, and Youngjoo Lee"
