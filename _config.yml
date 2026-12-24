@@ -12,7 +12,9 @@ timezone: Asia/Seoul
 
 author:
   name: Jaehee Kim
-  # One line under the name at the top of the home page.
+  # Shown with the name at the top of the home page.
+  role: Ph.D. Candidate
+  affiliation: POSTECH EE
   tagline: Digital hardware for forward error correction and quantum error correction.
   email: jayjay@postech.ac.kr
   avatar: /assets/img/jaehee.jpg

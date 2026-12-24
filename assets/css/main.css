@@ -84,9 +84,25 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--link); outline-
 #theme-toggle { margin-left: auto; }
 
 /* Opening screen */
-.hero { padding: 18px 0 64px; }
+.hero { padding: 18px 0 64px; container-type: inline-size; }
 h1 { font-size: clamp(54px, 9vw, 116px); font-weight: 700; line-height: 0.95; letter-spacing: -0.035em; }
-.lede { max-width: 31em; margin-top: 20px; font-size: clamp(19px, 2.1vw, 25px); line-height: 1.35; text-wrap: balance; }
+.role { margin-top: 16px; font-size: 20px; font-weight: 500; line-height: 1.35; }
+.role span + span::before { content: "/ "; color: var(--muted); font-weight: 400; }
+/* The tagline is about 34.8em wide: it shrinks a little to stay on one line, and breaks into
+   two even lines (the longer one about 19em) once the page is too narrow for that. */
+.lede { margin-top: 8px; font-size: min(25px, 100cqi / 35.2); line-height: 1.35; text-wrap: balance; }
+@container (max-width: 600px) {
+  .role { margin-top: 14px; font-size: 17px; }
+  .lede { font-size: clamp(15px, 100cqi / 19.3, 18px); }
+}
+/* With room to spare, the role sits beside the name in two lines, on the name's baseline. */
+@container (min-width: 760px) {
+  .name { display: flex; align-items: flex-end; align-items: last baseline; gap: 30px; }
+  .role { margin-top: 0; font-size: 22px; }
+  .role span { display: block; }
+  .role span + span::before { content: none; }
+  .lede { margin-top: 20px; }
+}
 
 .page-head { padding: 18px 0 44px; }
 .page-head p { font-weight: 500; }
