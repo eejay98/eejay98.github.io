@@ -8,7 +8,7 @@ Pushing to `main` rebuilds the site automatically — no local build is required
 | What | Where |
 | --- | --- |
 | Name, tagline, email, social links, CV link | `_config.yml` |
-| About text | `index.html` (`about` section) |
+| About text, research interests | `index.html` (`about` and `research` sections) |
 | News | `_data/news.yml` |
 | Education | `_data/education.yml` |
 | Experience | `_data/experience.yml` (sorted by `end`; ongoing roles first) |

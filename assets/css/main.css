@@ -84,7 +84,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--link); outline-
 #theme-toggle { margin-left: auto; }
 
 /* Opening screen */
-.hero { padding: 18px 0 64px; container-type: inline-size; }
+.hero { padding: 18px 0 44px; container-type: inline-size; }
 h1 { font-size: clamp(54px, 9vw, 116px); font-weight: 700; line-height: 0.95; letter-spacing: -0.035em; }
 .role { margin-top: 16px; font-size: 20px; font-weight: 500; line-height: 1.35; }
 .role span + span::before { content: "/ "; color: var(--muted); font-weight: 400; }
@@ -109,7 +109,7 @@ h1 { font-size: clamp(54px, 9vw, 116px); font-weight: 700; line-height: 0.95; le
 .page-head h1 { margin-top: 10px; font-size: clamp(42px, 7vw, 84px); }
 
 /* Tanner graph */
-.tanner { margin-top: 28px; }
+.tanner { margin-top: 36px; }
 .tanner figcaption { margin-bottom: 16px; font-size: 20px; font-weight: 700; line-height: 1.3; letter-spacing: -0.01em; text-wrap: balance; }
 #graph { display: block; width: 100%; min-height: 330px; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
 #graph text { font-family: "Schibsted Grotesk", system-ui, sans-serif; }
@@ -158,8 +158,7 @@ h2 { margin-bottom: 26px; font-size: 30px; font-weight: 700; line-height: 1.1; l
 /* About */
 .about { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 48px; align-items: center; }
 .about img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 72% 60%; border-radius: 14px; }
-.about-text { max-width: 33em; font-size: clamp(19px, 1.9vw, 23px); line-height: 1.5; }
-.about-text p + p { margin-top: 0.8em; }
+.about-text, .lead { max-width: 33em; font-size: clamp(19px, 1.9vw, 23px); line-height: 1.5; }
 .links { display: flex; flex-wrap: wrap; gap: 6px 24px; margin-top: 26px; font-size: 17px; font-weight: 500; }
 
 /* News */
@@ -204,10 +203,10 @@ h2 { margin-bottom: 26px; font-size: 30px; font-weight: 700; line-height: 1.1; l
 /* Small screens */
 @media (max-width: 760px) {
   .wrap { padding: 0 20px; }
-  .top-nav { gap: 0 12px; font-size: 14px; }
-  #theme-toggle { padding: 10px 0; border-color: transparent; font-size: 14px; }
-  .hero { padding: 16px 0 52px; }
-  .tanner { margin-top: 26px; }
+  .top-nav { gap: 0 clamp(8px, 2.5vw, 12px); font-size: clamp(12.5px, 3.6vw, 14px); }
+  #theme-toggle { padding: 10px 0; border-color: transparent; font-size: inherit; }
+  .hero { padding: 16px 0 36px; }
+  .tanner { margin-top: 30px; }
   .controls p { flex-basis: 100%; order: 2; }
   section { padding-bottom: 60px; }
   .pair, .about { grid-template-columns: 1fr; }
