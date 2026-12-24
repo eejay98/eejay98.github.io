@@ -32,14 +32,14 @@ social:
 
 # Sections of the home page.
 nav:
-  - title: Experience
-    url: /#experience
+  - title: About
+    url: /#about
   - title: Research
     url: /#research
   - title: Publications
     url: /#publications
-  - title: Contact
-    url: /#contact
+  - title: Recognition
+    url: /#recognition
 
 markdown: kramdown
 plugins:
