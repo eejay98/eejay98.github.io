@@ -203,8 +203,9 @@ h2 { margin-bottom: 26px; font-size: 30px; font-weight: 700; line-height: 1.1; l
 /* Small screens */
 @media (max-width: 760px) {
   .wrap { padding: 0 20px; }
-  .top-nav { gap: 0 clamp(8px, 2.5vw, 12px); font-size: clamp(12.5px, 3.6vw, 14px); }
-  #theme-toggle { padding: 10px 0; border-color: transparent; font-size: inherit; }
+  .top-nav { gap: 0 clamp(8px, 2.2vw, 12px); font-size: clamp(12.5px, 3.47vw, 14px); }
+  #theme-toggle { position: relative; padding: 8px clamp(8px, 2.3vw, 12px); font-size: inherit; }
+  #theme-toggle::after { content: ""; position: absolute; inset: -8px; } /* larger touch area */
   .hero { padding: 16px 0 36px; }
   .tanner { margin-top: 30px; }
   .controls p { flex-basis: 100%; order: 2; }
@@ -221,8 +222,8 @@ h2 { margin-bottom: 26px; font-size: 30px; font-weight: 700; line-height: 1.1; l
   #pubs-toggle { margin-left: 0; }
 }
 
-/* The four menu items need about 337px to stay on one line. */
-@media (max-width: 340px) {
+/* The four menu items and the button need about 354px to stay on one line. */
+@media (max-width: 355px) {
   .top-nav a[href$="#recognition"] { display: none; }
 }
 
