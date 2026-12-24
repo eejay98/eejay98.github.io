@@ -32,12 +32,12 @@ social:
 
 # Sections of the home page.
 nav:
+  - title: Experience
+    url: /#experience
   - title: Research
     url: /#research
   - title: Publications
     url: /#publications
-  - title: Experience
-    url: /#experience
   - title: Contact
     url: /#contact
 

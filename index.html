@@ -38,24 +38,6 @@ graph: true
     </div>
   </section>
 
-  <section id="research">
-    <h2>Research Interests</h2>
-    <p class="research-text">
-      My research interests lie in the digital hardware design for Forward Error Correction (FEC)
-      and Quantum Error Correction (QEC) systems.
-    </p>
-    <figure class="tanner">
-      <figcaption id="graph-title">Tanner graph of the [[7,1,3]] Steane code</figcaption>
-      <svg id="graph" role="group" aria-labelledby="graph-title"></svg>
-      <div class="controls">
-        <button class="btn btn-fill" id="decode" type="button">Decode</button>
-        <button class="btn" id="noise" type="button">Add noise</button>
-        <p id="graph-status" aria-live="polite" aria-atomic="true"></p>
-      </div>
-    </figure>
-    <noscript><style>.tanner { display: none; }</style></noscript>
-  </section>
-
   <section id="news">
     <h2>News</h2>
     <ul class="news">
@@ -68,18 +50,23 @@ graph: true
     </ul>
   </section>
 
-  <section id="publications">
-    <h2>Publications</h2>
-    <ul class="pubs selected-only" id="pubs">
-      {%- for pub in site.data.publications %}
-      {% include publication.html pub=pub %}
-      {%- endfor %}
-    </ul>
-    {%- comment -%} Opens the list in place; without JavaScript it is a plain link to the full page. {%- endcomment %}
-    <a class="btn" id="pubs-toggle" href="{{ '/publications.html' | relative_url }}">Show all {{ site.data.publications | size }} publications</a>
-  </section>
-
   <div class="pair">
+    <section id="education">
+      <h2>Education</h2>
+      <ul class="entries">
+        {%- for e in site.data.education %}
+        <li>
+          <img src="{{ e.logo | relative_url }}" alt="" width="44" height="44">
+          <div>
+            <p class="org">{{ e.institution }}</p>
+            <p>{{ e.degree }}</p>
+            <p class="date">{{ e.period }}</p>
+          </div>
+        </li>
+        {%- endfor %}
+      </ul>
+    </section>
+
     <section id="experience">
       <h2>Experience</h2>
       <ul class="entries">
@@ -100,23 +87,36 @@ graph: true
         {%- endfor %}
       </ul>
     </section>
-
-    <section id="education">
-      <h2>Education</h2>
-      <ul class="entries">
-        {%- for e in site.data.education %}
-        <li>
-          <img src="{{ e.logo | relative_url }}" alt="" width="44" height="44">
-          <div>
-            <p class="org">{{ e.institution }}</p>
-            <p>{{ e.degree }}</p>
-            <p class="date">{{ e.period }}</p>
-          </div>
-        </li>
-        {%- endfor %}
-      </ul>
-    </section>
   </div>
+
+  <section id="research">
+    <h2>Research Interests</h2>
+    <p class="research-text">
+      My research interests lie in the digital hardware design for Forward Error Correction (FEC)
+      and Quantum Error Correction (QEC) systems.
+    </p>
+    <figure class="tanner">
+      <figcaption id="graph-title">Tanner graph of the [[7,1,3]] Steane code</figcaption>
+      <svg id="graph" role="group" aria-labelledby="graph-title"></svg>
+      <div class="controls">
+        <button class="btn btn-fill" id="decode" type="button">Decode</button>
+        <button class="btn" id="noise" type="button">Add noise</button>
+        <p id="graph-status" aria-live="polite" aria-atomic="true"></p>
+      </div>
+    </figure>
+    <noscript><style>.tanner { display: none; }</style></noscript>
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+    <ul class="pubs selected-only" id="pubs">
+      {%- for pub in site.data.publications %}
+      {% include publication.html pub=pub %}
+      {%- endfor %}
+    </ul>
+    {%- comment -%} Opens the list in place; without JavaScript it is a plain link to the full page. {%- endcomment %}
+    <a class="btn" id="pubs-toggle" href="{{ '/publications.html' | relative_url }}">Show all {{ site.data.publications | size }} publications</a>
+  </section>
 
   <section id="recognition">
     <h2>Recognition</h2>
